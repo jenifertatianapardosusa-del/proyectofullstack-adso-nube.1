@@ -4,7 +4,7 @@
  */
 
 // URL Base del servidor Backend de la Actividad 5
-const API_URL = "http://127.0.0.1:8000/tareas";
+const API_URL = "https://api-adso-zuyo.onrender.com/tareas";
 
 // Elementos del DOM
 const formulario = document.getElementById("form-tarea");
